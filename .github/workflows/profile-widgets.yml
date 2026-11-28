@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [".github/workflows/profile-widgets.yml"]
+    paths: [".github/workflows/profile-widgets.yml", ".github/scripts/**"]
 
 permissions:
   contents: write
@@ -39,8 +39,9 @@ jobs:
           user: ${{ github.repository_owner }}
           readme: README.md
           dir: metrics
+      - run: node .github/scripts/badges.mjs
       - run: |
-          git add README.md metrics/pr-stats-*.svg
+          git add README.md metrics/pr-stats-*.svg metrics/badge-*.svg
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
