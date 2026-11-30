@@ -1,5 +1,6 @@
-🔭 I’m working on understanding the mechanism behind human brain resilience against cognitive decline using machine learning, multimodal deep learning and some principles from complex systems.
-📫 How to reach me: click [here](https://don-yin.uk)
+<img alt="Don Yin, Clinical Neurosciences PhD at the University of Cambridge" src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:1f6feb,100:8957e5&text=Don%20Yin&fontSize=48&fontColor=ffffff&desc=Clinical%20Neurosciences%20PhD%20%C2%B7%20University%20of%20Cambridge&descSize=18&descAlignY=55&fontAlignY=32" width="100%" />
+
+<p align="center">I study how some brains stay resilient against cognitive decline, using multimodal neuroimaging and machine learning. <a href="https://don-yin.uk">don-yin.uk</a></p>
 
 <p align="center">
   <a href="https://scholar.google.com/citations?user=oUPxVy0AAAAJ"><img alt="Google Scholar" src="./metrics/badge-scholar.svg" height="34" /></a>
