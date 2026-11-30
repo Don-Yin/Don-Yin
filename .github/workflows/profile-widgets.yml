@@ -16,21 +16,7 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  summary-cards:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v5
-      - uses: vn7n24fzkq/github-profile-summary-cards@release
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        with:
-          USERNAME: ${{ github.repository_owner }}
-          BRANCH_NAME: main
-          UTC_OFFSET: 0
-
-  pr-stats-cards:
-    needs: summary-cards
-    if: ${{ always() }}
+  cards:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
@@ -40,12 +26,16 @@ jobs:
           readme: README.md
           dir: metrics
       - run: node .github/scripts/badges.mjs
+      - uses: yoshi389111/github-profile-3d-contrib@v0.9.3
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
       - run: |
-          git add README.md metrics/pr-stats-*.svg metrics/badge-*.svg
+          git add README.md metrics/pr-stats-*.svg metrics/badge-*.svg profile-3d-contrib/profile-night-view.svg profile-3d-contrib/profile-green.svg
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Update PR stats cards"
+          git commit -m "Update profile widgets"
           git pull --rebase && git push
 
   snake:
