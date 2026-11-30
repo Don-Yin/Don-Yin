@@ -1,4 +1,7 @@
-<img alt="Don Yin, Clinical Neurosciences PhD at the University of Cambridge" src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:1f6feb,100:8957e5&text=Don%20Yin&fontSize=48&fontColor=ffffff&desc=Clinical%20Neurosciences%20PhD%20%C2%B7%20University%20of%20Cambridge&descSize=18&descAlignY=55&fontAlignY=32" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:1f6feb,100:8957e5&text=Don%20Yin&fontSize=48&fontColor=ffffff&desc=Clinical%20Neurosciences%20PhD%20%C2%B7%20University%20of%20Cambridge&descSize=18&descAlignY=55&fontAlignY=32" />
+  <img alt="Don Yin, Clinical Neurosciences PhD at the University of Cambridge" src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0b3d91,100:4c1d95&text=Don%20Yin&fontSize=48&fontColor=ffffff&desc=Clinical%20Neurosciences%20PhD%20%C2%B7%20University%20of%20Cambridge&descSize=18&descAlignY=55&fontAlignY=32" width="100%" />
+</picture>
 
 <p align="center">I study how some brains stay resilient against cognitive decline, using multimodal neuroimaging and machine learning. <a href="https://don-yin.uk">don-yin.uk</a></p>
 
